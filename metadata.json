@@ -1,0 +1,8 @@
+{
+  "name": "2Hành Trình Tri Thức 5 - EduSpark",
+  "description": "Ứng dụng hỗ trợ học tập dành riêng cho học sinh Lớp 5 theo bộ sách Kết Nối Tri Thức Với Cuộc Sống, tập trung phát triển năng lực và phẩm chất.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
